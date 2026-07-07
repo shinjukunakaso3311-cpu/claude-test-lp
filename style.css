@@ -1,0 +1,287 @@
+:root {
+  --paper: #f7f4ef;
+  --ink: #1d2733;
+  --accent: #1f3655;
+  --line: #d8d2c8;
+  --muted: #655f58;
+  --white: #fffdf9;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: "Yu Gothic", "Hiragino Sans", "Noto Sans JP", "Segoe UI", sans-serif;
+  color: var(--ink);
+  background: var(--paper);
+  line-height: 1.9;
+  font-size: 16px;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.container {
+  width: min(940px, calc(100% - 2rem));
+  margin: 0 auto;
+}
+
+/* ヘッダー */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: rgba(247, 244, 239, 0.95);
+  border-bottom: 1px solid var(--line);
+}
+
+.header-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 0;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  font-weight: 700;
+}
+
+.brand-mark {
+  display: grid;
+  place-items: center;
+  width: 2.3rem;
+  height: 2.3rem;
+  border-radius: 50%;
+  background: var(--accent);
+  color: var(--white);
+  font-size: 1rem;
+}
+
+.brand small {
+  display: block;
+  color: var(--muted);
+  font-size: 0.8rem;
+  font-weight: 500;
+}
+
+.site-nav {
+  display: flex;
+  gap: 1rem;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.site-nav a:hover {
+  color: var(--accent);
+}
+
+/* ヒーロー */
+.hero {
+  padding: 4.8rem 0 3.2rem;
+}
+
+.hero-inner {
+  padding-bottom: 2rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.eyebrow {
+  display: inline-block;
+  margin: 0 0 0.7rem;
+  color: var(--accent);
+  font-size: 0.78rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+h1,
+h2,
+h3 {
+  margin-top: 0;
+  line-height: 1.5;
+  color: var(--ink);
+}
+
+h1 {
+  font-size: clamp(1.7rem, 2.8vw, 2.3rem);
+  margin-bottom: 0.9rem;
+  font-weight: 600;
+}
+
+h2 {
+  font-size: clamp(1.2rem, 2vw, 1.45rem);
+  margin-bottom: 0.7rem;
+  font-weight: 600;
+}
+
+h3 {
+  font-size: 1rem;
+  margin-bottom: 0.3rem;
+}
+
+.lead,
+.content-block p,
+.text-list p,
+.info-list p,
+.contact-form label {
+  color: var(--muted);
+}
+
+.lead {
+  max-width: 720px;
+  font-size: 1rem;
+}
+
+.hero-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem 1.4rem;
+  margin-top: 1.4rem;
+  padding-top: 0.8rem;
+  color: var(--accent);
+  font-size: 0.95rem;
+}
+
+.hero-meta p {
+  margin: 0;
+}
+
+/* セクション */
+.section {
+  padding: 3rem 0;
+}
+
+.section-soft {
+  background: rgba(255, 253, 249, 0.5);
+}
+
+.content-block {
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.text-list {
+  display: grid;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.text-list > div {
+  padding-top: 0.8rem;
+  border-top: 1px solid var(--line);
+}
+
+.info-list {
+  margin-top: 1rem;
+  padding-top: 0.8rem;
+  border-top: 1px solid var(--line);
+}
+
+.info-list p {
+  margin: 0.15rem 0;
+}
+
+.map-box {
+  margin-top: 1.2rem;
+  padding: 1rem;
+  border: 1px solid var(--line);
+  background: var(--white);
+}
+
+.map-title {
+  margin: 0 0 0.3rem;
+  font-weight: 600;
+  color: var(--accent);
+}
+
+/* お問い合わせ */
+.contact-form {
+  margin-top: 1rem;
+}
+
+.contact-form label {
+  display: block;
+  margin-bottom: 0.8rem;
+  font-weight: 600;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  margin-top: 0.35rem;
+  padding: 0.75rem 0.8rem;
+  border: 1px solid var(--line);
+  border-radius: 0.25rem;
+  background: var(--white);
+  color: var(--ink);
+  font: inherit;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  outline: none;
+  border-color: var(--accent);
+}
+
+.button {
+  display: inline-block;
+  margin-top: 0.2rem;
+  padding: 0.75rem 0.95rem;
+  border: 1px solid var(--line);
+  background: var(--white);
+  color: var(--accent);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.button:hover {
+  border-color: var(--accent);
+}
+
+.form-note {
+  min-height: 1.2rem;
+  margin: 0.65rem 0 0;
+  color: var(--accent);
+  font-weight: 600;
+}
+
+/* フッター */
+.site-footer {
+  padding: 1.3rem 0 2rem;
+  color: var(--muted);
+}
+
+.footer-inner {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--line);
+}
+
+/* レスポンシブ */
+@media (max-width: 760px) {
+  .site-nav {
+    display: none;
+  }
+
+  .hero {
+    padding-top: 3rem;
+  }
+
+  .footer-inner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
