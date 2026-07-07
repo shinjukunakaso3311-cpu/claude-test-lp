@@ -16,7 +16,7 @@ if (form && formNote) {
     const name = form.elements.namedItem('name')?.value || '';
     const message = form.elements.namedItem('message')?.value || '';
 
-    formNote.textContent = `${name}様、お問い合わせ内容を受け付けました。内容を確認のうえ、ご連絡いたします。`;
+    formNote.textContent = `${name}様、内容を受け付けました。確認のうえ、ご連絡いたします。`;
 
     if (message.trim()) {
       formNote.textContent += `\nご相談内容: ${message}`;
